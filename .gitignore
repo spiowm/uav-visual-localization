@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Локальні дані та результати запуску
+data/
+uav_data/
+*.zip
+*.tar
+predictions_*.csv
+.ipynb_checkpoints/
